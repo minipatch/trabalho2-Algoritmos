@@ -1,0 +1,23 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build C++",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-g",                    // gera debug symbols
+                "-Wall",                 // mostra warnings
+                "main.cpp",
+                "trianguloE.cpp",        // seus outros arquivos .cpp
+                "-o",
+                "tp2.out"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
